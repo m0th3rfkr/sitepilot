@@ -1,0 +1,56 @@
+{
+  "name": "sitepilot_default",
+  "description": "Default guardrails for SitePilot AI interactions",
+  "blocked_categories": [
+    "hate",
+    "self-harm", 
+    "sexual_minors",
+    "illegal",
+    "violence",
+    "harassment"
+  ],
+  "pii_redaction": { 
+    "inputs": true, 
+    "outputs": true, 
+    "entities": [
+      "EMAIL", 
+      "PHONE", 
+      "ADDRESS",
+      "CREDIT_CARD",
+      "SSN",
+      "PASSPORT_NUMBER",
+      "DRIVER_ID"
+    ]
+  },
+  "prompt_injection_defense": { 
+    "strip_system_prompts": true, 
+    "allow_listed_tools": [
+      "web_clone",
+      "templater", 
+      "crm",
+      "voice",
+      "avatar",
+      "geo",
+      "bedrock",
+      "guardrails",
+      "db",
+      "storage",
+      "events"
+    ]
+  },
+  "content_filters": {
+    "profanity": {
+      "enabled": true,
+      "action": "block"
+    },
+    "toxicity": {
+      "enabled": true,
+      "threshold": 0.7,
+      "action": "warn"
+    }
+  },
+  "rate_limiting": {
+    "requests_per_minute": 60,
+    "requests_per_hour": 1000
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "sitepilot",
+  "version": "1.0.0",
+  "description": "AWS-native website cloning and templating system with CRM integration",
+  "private": true,
+  "workspaces": [
+    "infra/cdk",
+    "app/streamlit_app",
+    "app/agents/sitepilot_core",
+    "app/agents/tools"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "deploy": "cd infra/cdk && cdk deploy --all",
+    "bootstrap": "cd infra/cdk && cdk bootstrap"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "bb_default_v1",
+  "description": "Default SitePilot template with modern design",
+  "colors": { 
+    "primary": "#FFD800", 
+    "secondary": "#111111", 
+    "text": "#111111", 
+    "bg": "#FFFFFF",
+    "accent": "#FF6B35",
+    "muted": "#6C757D"
+  },
+  "typography": { 
+    "font": "Inter", 
+    "scale": [40, 28, 20, 16, 14],
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    }
+  },
+  "components": { 
+    "hero": { 
+      "style": "centered", 
+      "cta": "Get Started",
+      "background": "gradient"
+    },
+    "section": {
+      "padding": "60px 0",
+      "max_width": "1200px"
+    },
+    "form": {
+      "style": "modern",
+      "border_radius": "8px",
+      "shadow": true
+    },
+    "button": {
+      "style": "solid",
+      "border_radius": "4px",
+      "hover_effect": "opacity"
+    }
+  },
+  "layout": {
+    "container_max_width": "1200px",
+    "grid_columns": 12,
+    "breakpoints": {
+      "mobile": "768px",
+      "tablet": "1024px",
+      "desktop": "1200px"
+    }
+  }
+}

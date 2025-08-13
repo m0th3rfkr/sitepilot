@@ -1,0 +1,46 @@
+{
+  "object": "contact",
+  "api_version": "v3",
+  "endpoint": "https://api.hubapi.com/crm/v3/objects/contacts",
+  "fields": {
+    "email": "properties.email",
+    "firstname": "properties.firstname",
+    "lastname": "properties.lastname", 
+    "notes": "properties.notes",
+    "lead_score": "properties.hs_lead_score",
+    "phone": "properties.phone",
+    "company": "properties.company",
+    "website": "properties.website",
+    "lifecyclestage": "properties.lifecyclestage",
+    "lead_source": "properties.hs_lead_source",
+    "create_date": "properties.createdate"
+  },
+  "custom_properties": {
+    "sitepilot_source": "properties.sitepilot_source",
+    "sitepilot_timestamp": "properties.sitepilot_timestamp",
+    "sitepilot_intent_score": "properties.sitepilot_intent_score",
+    "sitepilot_journey_id": "properties.sitepilot_journey_id",
+    "sitepilot_original_domain": "properties.sitepilot_original_domain"
+  },
+  "default_values": {
+    "lifecyclestage": "lead",
+    "hs_lead_source": "Website",
+    "sitepilot_source": "website_cloner"
+  },
+  "search_fields": ["email"],
+  "required_fields": ["email"],
+  "validation": {
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "firstname": {
+      "type": "string",
+      "max_length": 100
+    },
+    "lastname": {
+      "type": "string", 
+      "max_length": 100
+    }
+  }
+}
